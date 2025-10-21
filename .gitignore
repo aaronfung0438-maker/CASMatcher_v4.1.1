@@ -1,0 +1,64 @@
+# Excel files
+*.xlsx
+*.xls
+*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Logs
+*.log
+
+# Personal configuration files
+config.ini
+
+# Output directories
+3_Downloaded_IMDS_Report/
+4_Output_Result/
+5_Summary/
+6_DownloadFail/
+Match_Temp_Files/
+
+# Temporary files
+*.tmp
+~$*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

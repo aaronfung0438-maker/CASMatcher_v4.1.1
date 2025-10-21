@@ -1,0 +1,3 @@
+[Settings]
+latest_standard_path = ./latest_standard
+description = Path to the latest standard folder. You can change this to any location.
